@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Jaume Puig, co-founder and CTO of Enginy</title>
+    <meta name="description" content="Jaume Puig is the co-founder and CTO of Enginy, the AI sales platform. Fly through their story over the real Barcelona, from the beach at sunset to the city at night." />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://jaume.ai/" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./touch.png" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Jaume Puig, co-founder and CTO of Enginy" />
+    <meta property="og:description" content="How I got from building games at school to building Enginy, told as a flight over the real Barcelona." />
+    <meta property="og:url" content="https://jaume.ai/" />
+    <meta property="og:image" content="https://jaume.ai/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jaume Puig, cut out of paper and as tall as the hills, on the sea in front of Barcelona at sunset." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Jaume Puig","jobTitle":"Co-founder and CTO","worksFor":{"@type":"Organization","name":"Enginy","url":"https://www.enginy.ai/"},"address":{"@type":"PostalAddress","addressLocality":"Barcelona"},"url":"https://jaume.ai/","sameAs":["https://github.com/jamipuchi","https://www.linkedin.com/in/jaume-puig-turon"]}
+    </script>
+    <script>
+      // Ask for what the first picture needs before any of the code has arrived.
+      ;(function () {
+        document.documentElement.classList.add('js')
+        var q = new URLSearchParams(location.search)
+        if (q.has('plain') || (matchMedia('(prefers-reduced-motion: reduce)').matches && !q.has('fly'))) return
+        var s = q.has('lite') || (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 820) ? '_s' : ''
+        var soon = (window.__soon = {})
+        ;['data/terrain.bin', 'data/coast.png', 'data/me' + s + '.avif'].forEach(function (p) {
+          ;(soon[p] = fetch(p)).catch(function () {})
+        })
+        ;['./assets/world-BDdKM88X.js', './assets/work--FLr8h8J.js', './assets/env-C8SFZF37.js', './assets/geo-CAZtvsZg.js', './assets/mirror-D4yibaj3.js', './assets/height-Cx3Gpslf.js', './assets/app-lhscz2jQ.js', './assets/story-1tkPkNIW.js', './assets/paper-CUC5g4js.js', './assets/cast-CV6zgCM_.js', './assets/model-Dy5pw-cx.js', './assets/portrait-CMUA0Bti.js'].forEach(function (p) {
+          var l = document.createElement('link')
+          l.rel = 'modulepreload'
+          l.href = p
+          document.head.append(l)
+        })
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-DaFISAiA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CCmIw1tp.css">
+  </head>
+  <body>
+    <canvas id="view" aria-hidden="true"></canvas>
+    <div id="fade" aria-hidden="true"></div>
+
+    <div id="loader" role="status">
+      <p class="count" aria-hidden="true">0</p>
+      <p class="note">Turning on the lights in Barcelona</p>
+    </div>
+
+    <header class="bar">
+      <a class="me" href="#top">Jaume Puig</a>
+      <div class="clock" title="Drag to move the sun">
+        <p><time id="clock">17:06</time><span id="sky">golden hour</span></p>
+        <svg viewBox="0 0 240 40" aria-hidden="true"><path class="arc" /><path class="land" /><circle r="4" /></svg>
+        <input id="hour" type="range" min="0" max="1439" step="1" value="1026" aria-label="Time of day" />
+      </div>
+      <nav aria-label="Controls">
+        <button id="sound" type="button" aria-pressed="false">Sound</button>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="index">Index</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="beat sea" data-in="-1" data-out="0.8" aria-labelledby="h-me">
+        <h1 id="h-me" class="ghost">Jaume Puig</h1>
+        <p class="lede">I’m the co-founder and CTO of Enginy, the AI sales platform we’re building in Barcelona.</p>
+        <p class="aside">This is how I got here, told over the real city. <b class="cue">Scroll to fly.</b></p>
+        <p class="fly"><a class="act" href="?fly">Fly through it in 3D</a></p>
+      </section>
+
+      <section class="beat road" data-gate="0" data-part="friends"><h2 class="ghost">10</h2><p>I was ten when I met Kai, now my co-founder at Enginy. We’ve been building things together ever since.</p></section>
+      <section class="beat road" data-gate="1"><h2 class="ghost">15</h2><p>With friends, I won a school startup contest with an app to help people in need. The prize was a trip to Silicon Valley, and I came home hooked.</p></section>
+      <section class="beat road" data-gate="2"><h2 class="ghost">UPC</h2><p>I was waiting tables when I started computer engineering. I trained my first neural network along the way.</p></section>
+      <section class="beat road" data-gate="3"><h2 class="ghost">2018</h2><p>In one July I built Snake, Flappy Bird, Crossy Road and Piano Tiles for the phone. Remember the snake, it comes back.</p></section>
+
+      <section class="beat side sky" data-in="5.62" data-out="6.98" aria-labelledby="h-sky" data-part="skyscanner">
+        <h2 id="h-sky" class="ghost">Skyscanner</h2>
+        <p class="lede">My degree project was an app for booking trips. Then I went to work on the one that travellers around the world already had on their phones.</p>
+        <div class="board" id="board" aria-label="Departures"></div>
+        <p class="hint" data-touch="Tap the sky to send a plane.">Click the sky to send a plane.</p>
+      </section>
+
+      <section class="beat side low" data-in="7.72" data-out="8.85" aria-labelledby="h-relic" data-part="newrelic">
+        <h2 id="h-relic" class="ghost">New Relic</h2>
+        <p class="lede">Here I learned to see inside software while it’s running. <span class="cue-in">A city can be read the same way: every building below answers with its real age and height.</span></p>
+        <p class="hint" data-touch="Touch a building to read it.">Point at a building to read it.</p>
+      </section>
+
+      <section class="beat side low enginy" data-in="9.9" data-out="11.4" aria-labelledby="h-enginy" data-part="enginy">
+        <h2 id="h-enginy" class="ghost">Enginy</h2>
+        <p class="lede">In 2023, Kai and I started Enginy, with Kai as CEO and me as CTO. The name is Catalan for ingenuity.</p>
+        <p class="aside">It’s an AI sales platform. It takes a team from finding the right companies to booking the meeting.</p>
+      </section>
+
+      <section class="beat side low product" data-in="11.95" data-out="13.4" aria-labelledby="h-product" data-part="product">
+        <h2 id="h-product" class="head steps"><span>Find.</span> <span>Enrich.</span> <span>Engage.</span></h2>
+        <p class="lede">Enginy finds the companies worth talking to, fills in what a seller needs to know from more than 30 data sources, and starts the conversation. AI does the research and the first draft. People decide, send and close.</p>
+        <p class="hint" data-touch="Tap a building to write to it.">Click a building to write to it.</p>
+      </section>
+
+      <section class="beat year" data-in="14.25" data-out="15.3" aria-labelledby="h-year" data-part="year">
+        <h2 id="h-year" class="head"><span>I build product.</span> <span>A lot.</span></h2>
+        <p class="lede">I’m a CTO who still ships nearly every day. Barcelona’s grid already looks like a contribution graph, so I borrowed it for a year of mine: every block is a day.</p>
+        <p class="big"><data value="10000">&gt;10k</data><span>GitHub contributions in a year</span></p>
+        <p class="hint" data-touch="Touch a block to read its day.">Point at a block to read its day.</p>
+      </section>
+
+      <section class="beat road ride" data-sign="0" data-part="story"><p>We began as three people in a tiny office, with a buggy product and no customers.</p></section>
+      <section class="beat road ride" data-sign="1"><p>Then came a €5M seed round, led by Samaipata with KFund and Itnig.</p></section>
+      <section class="beat road ride" data-sign="2"><p>More than 600 companies now sell with Enginy.</p></section>
+      <section class="beat road ride" data-sign="3"><p>Sifted ranked us the #3 fastest-growing startup in Southern Europe.</p></section>
+
+      <div class="beat take" data-in="16.12" data-out="19.5"><button class="act" type="button" data-ride>Take the handlebars</button></div>
+
+      <section class="beat side iron" data-in="20.3" data-out="21.22" aria-labelledby="h-220" data-part="gym">
+        <h2 id="h-220" class="head"><span>Off the</span> <span>clock</span></h2>
+        <p class="lede">The gym is how I switch off. This bar carries 220 kilos, one for each contribution on my busiest day.</p>
+        <button id="lift" class="act" type="button">Hold to lift</button>
+        <p class="reps" id="reps" role="status"></p>
+      </section>
+
+      <section class="beat side castell" data-in="22.2" data-out="23.25" aria-labelledby="h-castell" data-part="castell">
+        <h2 id="h-castell" class="head"><span>About a</span> <span>hundred of us</span></h2>
+        <p class="lede">That’s the Enginy team today, and that’s how many people it takes to raise this castell in Plaça de Sant Jaume. Everyone at the bottom holds, so that the smallest one can climb. I don’t know a better picture of a startup.</p>
+      </section>
+
+      <section class="beat side end" data-in="24.45" data-out="99" aria-labelledby="h-end" data-part="end">
+        <h2 id="h-end" class="head"><span>Nowhere</span> <span>near done</span></h2>
+        <p class="lede">There’s a lot of Enginy left to build. If you’d like to build it with us, or sell with it, come and say hello.</p>
+        <ul class="links">
+          <li><a href="https://www.enginy.ai/" rel="noopener" target="_blank">Enginy</a></li>
+          <li><a href="https://www.linkedin.com/in/jaume-puig-turon" rel="me noopener" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/jamipuchi" rel="me noopener" target="_blank">GitHub</a></li>
+        </ul>
+        <p class="again"><button class="act" type="button" data-ride>Ride through my year</button><button id="snake" class="act quiet" type="button">Play Snake on it</button><button id="replay" class="act quiet" type="button">Fly again</button></p>
+        <svg class="sign" viewBox="-1 -1 66 61" role="img" aria-label="Jaume’s signature">
+          <mask id="pen" maskUnits="userSpaceOnUse" x="-2" y="-2" width="70" height="64"><g transform="scale(.10667)" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round">
+            <path pathLength="1" d="M22 150C30 205 70 245 130 244C215 243 290 180 325 100C345 45 335 3 300 3C240 3 150 130 95 237C50 330 5 440 3 500C2 540 15 552 30 545C90 510 150 380 168 245C110 345 70 430 38 497" />
+            <path pathLength="1" d="M250 265C225 262 198 290 203 312C215 320 240 285 250 265C245 290 250 305 270 303C290 298 305 280 312 265C300 290 305 300 315 300C340 285 345 275 352 262C340 285 345 298 355 295C370 280 375 265 380 255C370 280 370 290 375 290C390 270 400 258 408 258C415 262 405 285 412 290C425 270 435 258 445 260C450 265 440 285 450 290C470 290 490 270 500 262C505 255 490 252 480 270C475 290 500 295 530 290C560 280 590 265 595 252" /></g></mask>
+          <path mask="url(#pen)" d="M32.69.01a4 4 0 0 1 1.067.28c.28.128.685.39.903.58.217.192.534.555.705.806.17.252.396.709.5 1.016.106.307.233.878.28 1.27.053.413.05 1.24-.004 1.98-.058.772-.21 1.728-.39 2.438a26 26 0 0 1-.67 2.184c-.209.558-.697 1.632-1.086 2.386s-1.013 1.83-1.385 2.388a36 36 0 0 1-1.485 2.031c-.445.559-1.407 1.615-2.136 2.345s-1.76 1.672-2.291 2.093a35 35 0 0 1-1.88 1.378c-.502.337-1.28.823-1.727 1.08s-1.224.644-1.726.86c-.503.215-1.302.52-1.778.677-.475.156-.914.335-.977.395-.062.062-.207.5-.322.974a52 52 0 0 0-.466 2.285c-.142.782-.425 2.36-.628 3.505a69 69 0 0 1-.774 3.707 58 58 0 0 1-1.045 3.556 53 53 0 0 1-1.272 3.402 60 60 0 0 1-1.377 2.946 52 52 0 0 1-1.542 2.793 50 50 0 0 1-1.502 2.336 49 49 0 0 1-1.515 2.032c-.443.558-1.357 1.58-2.03 2.27-.675.689-1.502 1.462-1.837 1.715a8.5 8.5 0 0 1-1.219.753c-.413.197-.772.29-1.117.293-.361.002-.608-.064-.858-.229a2.5 2.5 0 0 1-.589-.587 3.3 3.3 0 0 1-.346-.71c-.059-.196-.13-.904-.16-1.575s.001-1.768.07-2.438c.067-.67.208-1.722.314-2.336.106-.615.304-1.598.442-2.184s.502-1.935.81-2.997a85 85 0 0 1 1.013-3.25c.25-.726.727-2.051 1.061-2.945.335-.894.815-2.151 1.067-2.794.251-.643.805-1.98 1.23-2.97.424-.992 1.165-2.66 1.646-3.708A131 131 0 0 1 9.718 25.8l-.78-.325a12 12 0 0 1-1.54-.819 17 17 0 0 1-1.473-1.103 13 13 0 0 1-1.4-1.467c-.42-.524-.925-1.33-1.298-2.076-.404-.809-.695-1.561-.861-2.235-.138-.558-.253-1.129-.254-1.269a.74.74 0 0 1 .205-.457c.113-.112.263-.175.333-.142.07.035.158.332.198.66.039.33.193.987.342 1.462.148.476.432 1.183.628 1.575.197.39.544.985.771 1.32.229.335.743.954 1.142 1.372.4.42 1.087 1.01 1.527 1.316.44.305 1.167.722 1.614.928.446.205.903.401 1.015.435.173.05.275-.078.683-.877.263-.516.965-1.83 1.56-2.92a121 121 0 0 1 2-3.504c.502-.838 1.44-2.3 2.081-3.25a95 95 0 0 1 2.314-3.251c.63-.838 1.64-2.118 2.243-2.844.602-.726 1.942-2.17 2.979-3.208 1.036-1.038 2.272-2.188 2.748-2.554a27 27 0 0 1 1.777-1.24c.503-.315 1.268-.708 1.701-.874a8 8 0 0 1 1.473-.395A7 7 0 0 1 32.69.01M9.667 27.566c-.423.873-1.11 2.319-1.527 3.212s-1.102 2.426-1.523 3.403c-.42.978-1.018 2.417-1.325 3.199a147 147 0 0 0-1.248 3.353c-.38 1.06-.904 2.615-1.165 3.453-.26.838-.652 2.186-.872 2.997s-.533 2.158-.695 2.996a38 38 0 0 0-.42 2.691c-.069.643-.127 1.74-.129 2.439-.003.903.045 1.438.167 1.853.116.394.262.651.451.79.154.114.406.206.559.203.153 0 .473-.078.71-.171a5.5 5.5 0 0 0 .94-.524c.28-.196.805-.62 1.168-.94.363-.322 1.072-1.05 1.574-1.618a45 45 0 0 0 1.664-2.016 50 50 0 0 0 1.586-2.25 54 54 0 0 0 1.529-2.488c.38-.67.998-1.86 1.373-2.642.374-.782.978-2.175 1.343-3.098.363-.922.846-2.247 1.072-2.945a58 58 0 0 0 .767-2.642c.196-.753.43-1.736.521-2.183.09-.447.41-2.23.71-3.961.3-1.732.577-3.24.613-3.353.054-.167.028-.158-.144.051-.116.14-.55.803-.967 1.473-.415.67-1.15 1.928-1.632 2.794-.481.865-1.257 2.328-1.723 3.25a177 177 0 0 0-1.962 4.063c-.614 1.313-1.742 3.735-2.505 5.383a278 278 0 0 1-2.883 5.993c-1.212 2.43-1.533 2.996-1.697 2.996a.223.223 0 0 1-.233-.203c-.015-.114.583-1.462 1.33-2.996A496 496 0 0 0 8.67 42.51c1.22-2.654 2.91-6.196 3.755-7.872s1.941-3.732 2.435-4.57a89 89 0 0 1 1.588-2.591c.374-.58.674-1.062.67-1.08-.01-.008-.293.028-.628.079-.335.05-1.182.096-1.88.101a14 14 0 0 1-2.285-.167 19 19 0 0 1-1.451-.304l-.437-.128zm53.582-.88c.082.016.244.156.36.31.175.229.195.331.113.554-.056.15-.33.446-.61.657s-.918.612-1.421.89-1.325.685-1.828.903c-.503.219-1.326.543-1.828.72-.503.179-1.43.413-2.058.521-.629.109-1.565.198-2.082.199-.526 0-1.163-.065-1.447-.148-.28-.081-.68-.264-1.27-.666l-.558.254c-.307.14-.868.306-1.245.371-.409.07-.89.086-1.194.04-.37-.058-.594-.166-.825-.398a2.05 2.05 0 0 1-.442-.775c-.07-.252-.105-.72-.08-1.042.025-.32.018-.583-.014-.587-.034-.002-.7.607-1.483 1.353-.782.745-1.524 1.41-1.65 1.476-.14.074-.297.087-.406.033a.6.6 0 0 1-.246-.229c-.038-.079.112-.529.33-1.004.294-.634.394-.972.374-1.27-.023-.35-.062-.41-.28-.437-.14-.016-.529.103-.864.266a9 9 0 0 0-1.219.753c-.335.252-1.01.921-1.499 1.487-.573.665-.96 1.03-1.091 1.03-.112 0-.25-.092-.305-.204-.08-.157-.021-.39.255-1.04.196-.46.356-.858.358-.89.001-.027-.307.25-.686.615-.38.366-.85.764-1.044.885a2.4 2.4 0 0 1-.813.279c-.358.048-.528.016-.787-.149a1.5 1.5 0 0 1-.482-.563c-.084-.196-.153-.435-.156-.533 0-.119-.277.09-.837.636-.46.447-1.04.916-1.292 1.04-.251.123-.584.226-.738.227a.8.8 0 0 1-.482-.202c-.141-.141-.202-.335-.195-1.066l-.512.482a5.4 5.4 0 0 1-1.147.784c-.35.166-.885.33-1.193.367a2.8 2.8 0 0 1-1.143-.097 2.45 2.45 0 0 1-.996-.546c-.226-.21-.474-.564-.552-.787a7 7 0 0 1-.197-.686c-.056-.268-.094-.238-.96.762-.496.572-1.078 1.207-1.295 1.411a7 7 0 0 1-.8.639c-.243.16-.548.266-.761.266a.78.78 0 0 1-.58-.231 1.3 1.3 0 0 1-.29-.536c-.036-.172.01-.594.104-.965.093-.363.31-.912.484-1.219.172-.307.753-.996 1.289-1.53.67-.668 1.149-1.052 1.533-1.23.308-.144.741-.288.965-.323.223-.033.578-.018.787.037.227.06.453.209.558.371.171.26.17.316-.052 1.397-.184.897-.21 1.208-.127 1.532.056.223.182.49.281.594.098.103.315.258.482.344q.306.153.864.113c.352-.027.78-.152 1.156-.343.328-.166.874-.554 1.212-.86.34-.307.87-.903 1.18-1.323.311-.419.657-.958.77-1.197.11-.24.282-.456.38-.481a.43.43 0 0 1 .334.08c.086.07.155.196.154.28-.002.082-.191.54-.42 1.015a16 16 0 0 0-.61 1.448c-.108.32-.195.675-.195.787 0 .192.018.195.305.05.168-.083.682-.513 1.143-.954a24 24 0 0 0 1.6-1.729c.419-.509.852-.953.964-.986q.204-.06.325.129c.1.156.053.377-.279 1.28-.22.6-.402 1.264-.404 1.855l.382-.059c.211-.032.611-.22.89-.42.28-.201.947-.815 1.48-1.365.535-.55 1.153-1.265 1.372-1.589.219-.322.443-.585.5-.585.056.001.16.06.231.13.07.071.128.232.127.357 0 .126-.14.572-.307.99s-.304.783-.305.813c0 .027.31-.183.687-.47.376-.286.846-.601 1.04-.7.196-.101.562-.235.813-.299.357-.091.543-.087.853.016.218.073.493.262.61.42.147.199.213.438.213.778 0 .422.021.476.152.375.085-.065.496-.431.914-.816.42-.384.888-.762 1.041-.84.203-.1.349-.112.533-.038.145.058.326.266.42.482.14.32.148.495.059 1.092-.065.44-.07.8-.012.94.051.126.195.28.32.344.137.07.498.096.89.068.407-.03.894-.154 1.88-.595v-.75c0-.671.032-.798.307-1.192.17-.241.535-.59.812-.774.391-.258.608-.332.962-.327.252.004.528.063.614.13a2 2 0 0 1 .33.379c.097.14.174.402.174.584s-.086.501-.19.71c-.103.21-.366.525-.583.7a5 5 0 0 1-.778.509c-.212.103-.382.224-.381.265s.242.157.535.254c.378.126.814.172 1.498.161a13.4 13.4 0 0 0 1.879-.186 17 17 0 0 0 1.829-.476c.503-.166 1.554-.611 2.336-.986s1.753-.897 2.158-1.16c.645-.418.735-.512.72-.764-.01-.158.023-.32.07-.36a.33.33 0 0 1 .236-.041ZM25.911 28.29c-.154.002-.508.12-.788.264a9 9 0 0 0-1.066.679c-.307.23-.78.649-1.049.93a5.4 5.4 0 0 0-.787 1.122c-.162.335-.331.827-.373 1.093-.063.397-.05.483.075.483.085-.002.29-.086.457-.187s.62-.503 1.004-.89 1.121-1.228 1.638-1.87.99-1.271 1.054-1.397c.104-.21.091-.229-.165-.227m26.595-.431c-.19.096-.523.38-.738.632-.215.251-.416.594-.446.762s-.026.328.008.357c.036.026.3-.075.59-.228.29-.152.7-.45.913-.661.227-.226.392-.492.405-.65.012-.175-.043-.29-.157-.33a1.4 1.4 0 0 0-.203-.06 5 5 0 0 0-.372.177ZM32.183.869c-.442.003-.997.082-1.321.187-.307.1-.902.354-1.32.566-.42.212-1.037.57-1.372.797s-.929.666-1.32.977-1.077.911-1.523 1.333a63 63 0 0 0-1.74 1.726 56 56 0 0 0-1.675 1.824 81 81 0 0 0-1.369 1.625c-.34.419-1.03 1.31-1.533 1.98a88 88 0 0 0-1.984 2.794c-.588.865-1.413 2.122-1.831 2.793a99 99 0 0 0-1.825 3.098 141 141 0 0 0-1.788 3.276c-.719 1.375-.726 1.398-.502 1.488.127.051.64.173 1.143.273.65.129 1.37.18 2.488.177 1.224-.003 1.802-.052 2.591-.222a25 25 0 0 0 2.133-.593c.614-.204 1.711-.672 2.438-1.04.726-.368 1.778-.97 2.336-1.336a33 33 0 0 0 2.082-1.52 33 33 0 0 0 2.186-1.974 32 32 0 0 0 1.934-2.135 33 33 0 0 0 1.483-2.031 30 30 0 0 0 1.186-1.982 26 26 0 0 0 .962-2.082c.247-.614.544-1.46.659-1.879.114-.418.282-1.15.372-1.625.09-.474.193-1.342.227-1.93.042-.698.02-1.294-.065-1.727a5.4 5.4 0 0 0-.37-1.142 4.8 4.8 0 0 0-.575-.855 3 3 0 0 0-.837-.608c-.394-.184-.68-.236-1.27-.233" />
+        </svg>
+      </section>
+    </main>
+
+    <div id="tip" role="status"></div>
+    <i id="wire" aria-hidden="true"></i>
+    <article id="card" aria-hidden="true">
+      <header><svg viewBox="0 0 2000 2000"><path /></svg><strong id="c-name"></strong><span id="c-size"></span></header>
+      <div class="part" data-at="2"><div><p id="c-way"></p></div></div>
+      <div class="part" data-at="3"><div><p>Filled in from three public sources</p></div></div>
+      <div class="part draft" data-at="4"><div><b id="c-state"></b><p id="c-draft"></p></div></div>
+      <div class="part reply" data-at="6"><div><p><strong>“Thursday works.”</strong> Meeting booked.</p></div></div>
+    </article>
+    <div id="toast" role="status"></div>
+
+    <div id="game" hidden>
+      <p class="score"><output id="score">0</output><span>contributions eaten</span></p>
+      <p class="time"><output id="left">60</output><span>seconds</span></p>
+      <div class="over" hidden>
+        <p class="result"></p>
+        <p><button id="retry" class="act" type="button">Play again</button><button id="share" class="act quiet" type="button">Copy my score</button><button id="quit" class="act quiet" type="button">Back to Jaume</button></p>
+      </div>
+      <p class="keys"><span data-touch="Swipe to steer.">Steer with the arrow keys or WASD.</span> <button id="stop" type="button">Leave</button></p>
+    </div>
+
+    <div id="drive" hidden>
+      <p class="score"><output id="lit">0</output><span>of &gt;10k contributions lit</span></p>
+      <p class="time"><output id="kmh">0</output><span>km/h</span></p>
+      <p class="today" id="today"></p>
+      <canvas id="map" width="1060" height="140" aria-hidden="true"></canvas>
+      <p class="keys"><span data-touch="Hold to ride, slide to steer.">Ride with the arrow keys or WASD. Every block you pass lights up a day.</span> <button id="park" type="button">Leave</button></p>
+    </div>
+
+    <dialog id="index" aria-label="Index">
+      <button id="close" type="button" aria-label="Close index">Close</button>
+      <ol class="chapters">
+        <li><a href="#top" data-go="0">Jaume Puig</a></li>
+        <li><a href="#top" data-go="2.4">Before Enginy</a></li>
+        <li><a href="#h-sky" data-go="6.3">Skyscanner</a></li>
+        <li><a href="#h-relic" data-go="8.25">New Relic</a></li>
+        <li><a href="#h-enginy" data-go="10.6">Enginy</a></li>
+        <li><a href="#h-product" data-go="13">Find, enrich, engage</a></li>
+        <li><a href="#h-year" data-go="14.8">I build product</a></li>
+        <li><a href="#h-product" data-go="16.2">Three people to 600 customers</a></li>
+        <li><a href="#h-220" data-go="20.8">Off the clock</a></li>
+        <li><a href="#h-castell" data-go="22.7">The team</a></li>
+        <li><a href="#h-end" data-go="25.2">Say hello</a></li>
+      </ol>
+      <div class="colophon">
+        <p id="found"></p>
+        <p>The city is real. Buildings, heights and years come from the Spanish cadastre (Dirección General del Catastro); aerial photography from the Institut Cartogràfic i Geològic de Catalunya, CC BY 4.0; 96,820 street trees from Open Data BCN, CC BY 4.0; streets and coast © OpenStreetMap contributors, ODbL; relief from Terrain Tiles on AWS. The sun sets as it does here in late December, unless you drag it.</p>
+        <p>The motorbike started as “Three Cylinder Naked Street Bike” by jamie3d, its rider as “Racer Bike” by Subhash5922j, the plane as “Boeing 787-8” by rocket0314 and the castellers as “Andrew” and “Veronica” by egunoff, all CC BY 4.0 on Sketchfab, reworked for this flight. Logos belong to their companies.</p>
+        <p>Built with three.js. Set in Mona Sans by GitHub and Source Serif by Adobe.</p>
+        <p>Visits are counted with Cloudflare, without cookies and without telling anyone apart.</p>
+        <p><a href="?plain" id="plain">Read it as a plain page</a></p>
+      </div>
+    </dialog>
+
+    <footer class="ruler" aria-hidden="true"></footer>
+    <script>
+      // Counts visits with Cloudflare Web Analytics, once the page has loaded and only on the real site.
+      if (location.hostname === 'jaume.ai' && !new URLSearchParams(location.search).has('still'))
+        addEventListener('load', function () {
+          var s = document.createElement('script')
+          s.defer = true
+          s.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+          s.dataset.cfBeacon = JSON.stringify({ token: '0bb98ffbc9a440d2a7b37ad53dba5493' })
+          document.body.append(s)
+        })
+    </script>
+  </body>
+</html>

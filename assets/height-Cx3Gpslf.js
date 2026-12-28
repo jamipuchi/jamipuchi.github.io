@@ -1,0 +1,1 @@
+function e(e,t,n){let r=(e.size-1)/e.span,i=Math.min(e.size-1.001,Math.max(0,(t-e.x)*r)),a=Math.min(e.size-1.001,Math.max(0,(e.y+e.span+n)*r)),o=i|0,s=a|0,c=i-o,l=a-s,u=e.heights,d=s*e.size+o;return(u[d]*(1-c)+u[d+1]*c)*(1-l)+(u[d+e.size]*(1-c)+u[d+e.size+1]*c)*l}export{e as t};
